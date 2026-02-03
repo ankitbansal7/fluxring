@@ -1,0 +1,12 @@
+# CMake
+build*/
+out*/
+CMakeCache.txt
+CMakeUserPresets.json
+CMakeFiles/
+
+# Visual Studio
+.vs/
+*.vcxproj*
+*.user
+x64/
