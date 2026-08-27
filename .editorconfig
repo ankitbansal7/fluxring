@@ -1,0 +1,40 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+
+[*.{h,hpp,c,cc,cpp,cxx}]
+indent_size = 4
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.{cmake,cmake.in}]
+indent_size = 4
+
+[CMakeLists.txt]
+indent_size = 4
+
+[*.{json,jsonc}]
+indent_size = 2
+
+[*.{py,sh,bash}]
+indent_size = 4
+
+[*.md]
+indent_size = 2
+# Two trailing spaces are a hard line break in Markdown.
+trim_trailing_whitespace = false
+
+[{.clang-format,.clang-tidy}]
+indent_size = 2
+
+[Makefile]
+indent_style = tab
+
+[LICENSE]
+insert_final_newline = false
